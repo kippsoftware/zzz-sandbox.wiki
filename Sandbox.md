@@ -7,3 +7,7 @@
 * Bullet 2
 * Bullet 3
 
+# Tables
+| Col1 | Col2
+| --- | ---
+| Cell1 | Cell2
